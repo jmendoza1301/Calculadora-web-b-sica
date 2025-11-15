@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Básica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 class="titulo">Calculadora Básica</h1>
+    <div class="calculadora">
+        
+        <!-- Pantalla de la calculadora aqui se muestran los números y resultados -->
+        <input type="text" id="pantalla" disabled>
+
+        <!-- configuración de todos los botones -->
+        <div class="botones">
+           
+            <!-- configuración de botones (0-9), operaciones (+, −, ×, ÷), 
+             botón de igual =, y botón para limpiar C. -->
+            <button class="btn borrar" onclick="limpiar()">C</button>
+            <button class="btn" onclick="agregar('/')">÷</button>
+            <button class="btn" onclick="agregar('*')">x</button>
+            <button class="btn" onclick="agregar('-')">-</button>
+
+            <button class="btn" onclick="agregar('7')">7</button>
+            <button class="btn" onclick="agregar('8')">8</button>
+            <button class="btn" onclick="agregar('9')">9</button>
+            <button class="btn" onclick="agregar('+')">+</button>
+
+            <button class="btn" onclick="agregar('4')">4</button>
+            <button class="btn" onclick="agregar('5')">5</button>
+            <button class="btn" onclick="agregar('6')">6</button>
+            <button class="btn igual" onclick="calcular()">=</button>
+
+            <button class="btn" onclick="agregar('1')">1</button>
+            <button class="btn" onclick="agregar('2')">2</button>
+            <button class="btn" onclick="agregar('3')">3</button>
+
+            <button class="btn cero" onclick="agregar('0')">0</button>
+            <button class="btn" onclick="agregar('.')">.</button>
+        </div>
+    </div>
+    
+    <!-- Enlace de JavaScript donde esta la configuración de la calculadora -->
+    <script src="script.js"></script>
+</body>
+</html>
